@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 790be1eac3ca55540ae0007996717694, type: 3}
+  m_Name: Act3_Scene8
+  m_EditorClassIdentifier: 
+  sceneName: "\u7B2C\u4E09\u5E55\uFF1A\u7ED3\u675F"
+  actNumber: 0
+  backgroundSprite: {fileID: 2063826154672905881, guid: c0b0676e94d324c4a8757348ade2c84b, type: 3}
+  backgroundMusic: {fileID: 0}
+  dialogueLines:
+  - characterName: 
+    characterSprite: {fileID: 0}
+    dialogueText: "\u4ECE\u97F3\u4E50\u8282\u90A3\u665A\u5F00\u59CB\uFF0C\u6211\u548C\u987E\u662D\u91CE\u7684\u5173\u7CFB\u8FDB\u5165\u4E86\u4E00\u4E2A\u5168\u65B0\u7684\u7BC7\u7AE0\u3002"
+    voiceClip: {fileID: 0}
+  - characterName: 
+    characterSprite: {fileID: 0}
+    dialogueText: "\u6821\u56ED\u91CC\u7684\u6BCF\u4E00\u6761\u8DEF\u3001\u56FE\u4E66\u9986\u7684\u5EA7\u4F4D\u3001\u98DF\u5802\u7684\u7A97\u53E3\uFF0C\u90FD\u56E0\u4E3A\u201C\u604B\u4EBA\u201D\u8FD9\u4E2A\u8EAB\u4EFD\u800C\u53D8\u5F97\u4E0D\u4E00\u6837\u4E86\u3002"
+    voiceClip: {fileID: 0}
+  - characterName: 
+    characterSprite: {fileID: 0}
+    dialogueText: "\u6211\u4EEC\u50CF\u6240\u6709\u521D\u5C1D\u751C\u871C\u7684\u60C5\u4FA3\u4E00\u6837\uFF0C\u4EAB\u53D7\u7740\u9760\u5F97\u66F4\u8FD1\u7684\u6BCF\u4E00\u523B\u3001\u5F7C\u6B64\u9ED8\u5951\u7684\u6BCF\u4E00\u4E2A\u773C\u795E\u3001\u548C\u5728\u89D2\u843D\u91CC\u6084\u6084\u7275\u8D77\u7684\u624B\u3002"
+    voiceClip: {fileID: 0}
+  - characterName: 
+    characterSprite: {fileID: 0}
+    dialogueText: "\u90A3\u4EFD\u60B8\u52A8\uFF0C\u5728\u79CB\u672B\u51AC\u521D\u7684\u5FAE\u51C9\u7A7A\u6C14\u91CC\uFF0C\u6084\u6084\u53D1\u9175\uFF0C\u6084\u6084\u5347\u6E29\u3002"
+    voiceClip: {fileID: 0}

@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 790be1eac3ca55540ae0007996717694, type: 3}
+  m_Name: Act3_Scene1
+  m_EditorClassIdentifier: 
+  sceneName: "\u7B2C\u4E09\u5E55\uFF1A\u5608\u6742\u7684\u97F3\u4E50\u8282"
+  actNumber: 0
+  backgroundSprite: {fileID: -7326075703355357299, guid: 6511c3cd89dff2d4da7a3455c7529c2e, type: 3}
+  backgroundMusic: {fileID: 8300000, guid: 7ce6eacbc6816fd46a98c2b8e07f8a25, type: 3}
+  dialogueLines:
+  - characterName: 
+    characterSprite: {fileID: 0}
+    dialogueText: "\u5DE8\u5927\u7684\u821E\u53F0\u706F\u5149\u7EDA\u70C2\uFF0C\u97F3\u6D6A\u5982\u6F6E\u6C34\u822C\u6D8C\u52A8\u3002\u53F0\u4E0B\u662F\u5BC6\u5BC6\u9EBB\u9EBB\u3001\u968F\u7740\u8282\u594F\u6447\u6446\u7684\u4EBA\u7FA4\uFF0C\u7A7A\u6C14\u4E2D\u6DF7\u6742\u7740\u6C57\u6C34\u3001\u5C18\u571F\u3001\u7206\u7C73\u82B1\u7684\u751C\u817B\u6C14\u606F\u4E0E\u7535\u5B50\u70DF\u7684\u5473\u9053\u3002\u591C\u7A7A\u5728\u4E94\u5149\u5341\u8272\u7684\u706F\u5F71\u4E2D\u53D8\u5E7B\u4E0D\u4F11\uFF0C\u50CF\u4E00\u5E45\u52A8\u6001\u7684\u9713\u8679\u753B\u5377\u3002"
+    voiceClip: {fileID: 0}
+  - characterName: 
+    characterSprite: {fileID: 0}
+    dialogueText: "\u5DE8\u5927\u7684\u58F0\u6D6A\u51E0\u4E4E\u8981\u6380\u7FFB\u5934\u9876\u7684\u591C\u5E55\uFF0C\u956D\u5C04\u5149\u675F\u50CF\u5229\u5203\u4E00\u6837\u5207\u5272\u7740\u4EBA\u6F6E\u3002\u6211\u548C\u987E\u662D\u91CE\u7AD9\u5728\u4EBA\u7FA4\u7684\u4E2D\u540E\u90E8\uFF0C\u88AB\u8282\u594F\u7275\u5F15\u7740\uFF0C\u968F\u7740\u5927\u5BB6\u4E00\u8D77\u6643\u52A8\u7740\u8EAB\u4F53\u3002\u4EBA\u6F6E\u6324\u6324\u6518\u6518\uFF0C\u6211\u4EEC\u4E4B\u95F4\u867D\u7136\u9694\u7740\u4E00\u70B9\u8DDD\u79BB\uFF0C\u5374\u53C8\u4E0D\u65F6\u56E0\u4E3A\u62E5\u6324\u800C\u8F7B\u8F7B\u78B0\u89E6"
+    voiceClip: {fileID: 0}
+  - characterName: "\u6211"
+    characterSprite: {fileID: 0}
+    dialogueText: "\u963F\u91CE\uFF01"
+    voiceClip: {fileID: 0}
+  - characterName: 
+    characterSprite: {fileID: 0}
+    dialogueText: "\u6211\u8E2E\u8D77\u811A\u5C16\uFF0C\u9760\u8FD1\u4ED6\u8033\u8FB9\uFF0C\u5927\u58F0\u558A\u7740\uFF0C\u58F0\u97F3\u51E0\u4E4E\u88AB\u97F3\u6D6A\u541E\u6CA1\u3002"
+    voiceClip: {fileID: 0}
+  - characterName: "\u6211"
+    characterSprite: {fileID: 0}
+    dialogueText: "\u8FD9\u4E2A\u4E50\u961F\u73B0\u573A\u592A\u68D2\u4E86\uFF01"
+    voiceClip: {fileID: 0}
+  - characterName: 
+    characterSprite: {fileID: -5835476406965248911, guid: d264e47e36ad287428fad35a66726724, type: 3}
+    dialogueText: "\u987E\u662D\u91CE\u4FA7\u8FC7\u5934\uFF0C\u4E00\u9053\u5F69\u5149\u843D\u5728\u4ED6\u7684\u8138\u4E0A\uFF0C\u5728\u4ED6\u6DF1\u9083\u7684\u773C\u775B\u91CC\u8DF3\u8DC3\u3002\u4ED6\u70B9\u4E86\u70B9\u5934\uFF0C\u5634\u89D2\u626C\u8D77\u4E00\u4E2A\u6D45\u6D45\u7684\u5F27\u5EA6\u3002\u5728\u8FD9\u6837\u7684\u6C1B\u56F4\u91CC\uFF0C\u4ED6\u90A3\u4EFD\u4E00\u8D2F\u7684\u758F\u79BB\u611F\uFF0C\u4EFF\u4F5B\u4E5F\u88AB\u51B2\u6DE1\u4E86\u3002"
+    voiceClip: {fileID: 0}
+  - characterName: 
+    characterSprite: {fileID: -5835476406965248911, guid: d264e47e36ad287428fad35a66726724, type: 3}
+    dialogueText: "\u7A81\u7136\uFF0C\u4E00\u4E2A\u4EBA\u4ECE\u540E\u9762\u6FC0\u52A8\u5730\u649E\u4E86\u8FC7\u6765\u3002\u4ED6\u4E0B\u610F\u8BC6\u5730\u4F38\u51FA\u624B\uFF0C\u6321\u5728\u6211\u8EAB\u4FA7\uFF0C\u628A\u6211\u62A4\u4F4F"
+    voiceClip: {fileID: 0}
